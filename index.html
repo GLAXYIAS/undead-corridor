@@ -1,63 +1,45 @@
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
-    <!-- === YOUR CDN LINK (this is what makes it unblocked) === -->
-    <base href="https://cdn.jsdelivr.net/gh/glaxyias/undead-corridor@main/">
+  <!-- YOUR CDN BASE - this is the important line -->
+  <base href="https://cdn.jsdelivr.net/gh/glaxyias/undead-corridor@main/">
 
-    <meta charset="utf-8">
-    <title>Undead Corridor - Unblocked</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    
-    <style>
-        body { 
-            margin:0; 
-            padding:0; 
-            background:#000; 
-            overflow:hidden; 
-            height:100vh; 
-            font-family:Arial, sans-serif;
-        }
-        #header { 
-            text-align:center; 
-            padding:15px; 
-            background:#111; 
-            font-size:28px; 
-            font-weight:bold; 
-            color:white;
-        }
-        #game-container { 
-            width:100%; 
-            height:calc(100vh - 60px); 
-            position:relative;
-        }
-        iframe { 
-            width:100%; 
-            height:100%; 
-            border:none;
-        }
-    </style>
+  <meta charset="utf-8">
+  <title>Undead Corridor - Unblocked</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+  <style>
+    body { margin:0; padding:0; background:#000; overflow:hidden; height:100vh; font-family:Arial, sans-serif; }
+    #header { 
+      text-align:center; padding:15px; background:#111; font-size:28px; font-weight:bold; color:white;
+    }
+    #game-container { 
+      width:100%; height:calc(100vh - 60px); position:relative;
+    }
+    iframe { 
+      width:100%; height:100%; border:none;
+    }
+  </style>
 </head>
 <body>
-    <div id="header">Undead Corridor - Unblocked</div>
-    
-    <div id="game-container">
-        <iframe src="https://azgames.io/undead-corridor" 
-                allow="fullscreen; accelerometer; gyroscope; magnetometer; autoplay; encrypted-media"
-                sandbox="allow-scripts allow-same-origin allow-popups allow-forms">
-        </iframe>
-    </div>
+  <div id="header">Undead Corridor - Unblocked</div>
+  
+  <div id="game-container">
+    <iframe src="https://azgames.io/undead-corridor" 
+            allow="fullscreen; accelerometer; gyroscope; magnetometer; autoplay">
+    </iframe>
+  </div>
 
-    <script>
-        // Press F for Fullscreen
-        document.addEventListener('keydown', (e) => {
-            if (e.key.toLowerCase() === 'f') {
-                if (!document.fullscreenElement) {
-                    document.documentElement.requestFullscreen();
-                } else {
-                    document.exitFullscreen();
-                }
-            }
-        });
-    </script>
+  <script>
+    document.addEventListener('keydown', (e) => {
+      if (e.key.toLowerCase() === 'f') {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen();
+        } else {
+          document.exitFullscreen();
+        }
+      }
+    });
+  </script>
 </body>
 </html>
